@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+bilibili-task-*/
+*.jsonl
+*.parquet
+*.csv
+pause.request
+pid.txt

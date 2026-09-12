@@ -1,0 +1,4 @@
+interface:
+  display_name: Bilibili 评论抓取
+  short_description: 抓取视频和动态评论并导出 CSV、JSONL、Parquet
+  default_prompt: 使用 Bilibili 评论抓取能力，解析目标链接，获取必要登录态并输出可分析的评论文件。

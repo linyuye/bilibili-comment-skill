@@ -1,0 +1,4 @@
+requests>=2.31
+pandas>=2.0
+pyarrow>=14.0
+qrcode>=7.4
