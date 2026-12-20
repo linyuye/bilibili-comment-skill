@@ -63,4 +63,4 @@ python scripts\bilibili_comments.py crawl-user `
 
 ## License
 
-MIT License，详见 [LICENSE](LICENSE)。
+本仓库当前版本采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。
